@@ -217,7 +217,6 @@
 2a00:1dc0:caff:73::a568
 2a00:1dc0:caff:90::b3de
 2a00:1dc0:caff:138::94d2
-2a00:1dc0:caff:cc::ba58
 2a00:1dc0:caff:f4::bad5
 2a00:7b80:452:7000::214
 2a00:11c0:47:1e7e::
